@@ -309,7 +309,6 @@
           "XF86AudioPrev" = mkLockedSh "${noctalia} msg media previous";
           "XF86AudioNext" = mkLockedSh "${noctalia} msg media next";
 
-          "Pause" = mkLockedSh "${noctalia} msg media toggle";
           "Next" = mkLockedSh "${noctalia} msg mic-mute";
 
           "XF86MonBrightnessUp" = mkLockedSh "${noctalia} msg brightness-up";
