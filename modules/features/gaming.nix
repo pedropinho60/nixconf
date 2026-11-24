@@ -60,6 +60,7 @@
       olympus
 
       clonehero
+      yarg
 
       goverlay
     ];
