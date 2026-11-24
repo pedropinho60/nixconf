@@ -171,7 +171,7 @@
 
     programs.dconf.enable = true;
 
-    services.cloudflare-warp.enable = true;
+    networking.nameservers = ["1.1.1.1" "8.8.8.8"];
 
     services.syncthing = {
       enable = true;
