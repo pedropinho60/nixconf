@@ -15,6 +15,7 @@
         extraCompatPackages = with pkgs; [
           proton-ge-bin
         ];
+        remotePlay.openFirewall = true;
       };
 
       gpu-screen-recorder = {
