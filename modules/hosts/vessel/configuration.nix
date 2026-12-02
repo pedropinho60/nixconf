@@ -154,6 +154,7 @@
       krita
       ddcutil
       qbittorrent
+      fluxer-canary-bin
     ];
 
     services.lact.enable = true;
