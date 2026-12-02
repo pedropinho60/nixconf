@@ -43,7 +43,10 @@
 
     networking.hostName = "vessel";
 
-    networking.networkmanager.enable = true;
+    networking.networkmanager = {
+      enable = true;
+      dns = "none";
+    };
     systemd.network.wait-online.enable = false;
 
     time.timeZone = "America/Fortaleza";
