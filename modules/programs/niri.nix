@@ -66,8 +66,6 @@
               layout = "br";
               options = "ctrl:nocaps";
             };
-
-            numlock = _: {};
           };
 
           touchpad = {
