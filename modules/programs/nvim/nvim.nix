@@ -27,7 +27,9 @@
           p.markdown
           p.c
           p.cpp
+          p.go
           p.json
+          p.latex
         ]))
 
         telescope-nvim
@@ -44,6 +46,8 @@
 
         blink-cmp
         luasnip
+
+        ltex_extra-nvim
       ];
 
       specs.lazy = {
@@ -62,6 +66,9 @@
         lua-language-server
         stylua
         rust-analyzer
+        gopls
+        texlab
+        ltex-ls-plus
       ];
 
       settings.config_directory = ./.;

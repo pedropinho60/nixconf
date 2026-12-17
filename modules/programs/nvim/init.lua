@@ -200,6 +200,27 @@ local servers = {
     },
   },
 
+  gopls = {},
+
+  texlab = {},
+
+  ltex_plus = {
+    on_attach = function(_, _)
+      require("ltex_extra").setup({
+        load_langs = { "pt-BR", "en-US" },
+        init_check = true,
+        path = "",
+        log_level = "none",
+        server_opts = nil,
+      })
+    end,
+    settings = {
+      ltex = {
+        language = "pt-BR",
+      },
+    },
+  },
+
   rust_analyzer = {
     settings = {
       ["rust-analyzer"] = {
@@ -278,6 +299,7 @@ require("conform").setup({
     lua = { "stylua" },
     nix = { "alejandra" },
     rust = { "rustfmt" },
+    go = { "gofmt" },
   },
 
   formatters = {

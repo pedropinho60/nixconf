@@ -171,6 +171,7 @@
       qbittorrent
       fluxer-canary-bin
       sbctl
+      texliveFull
     ];
 
     services.lact.enable = true;
