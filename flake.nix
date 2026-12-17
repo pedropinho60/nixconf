@@ -10,6 +10,18 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    lanzaboote = {
+      url = "github:nix-community/lanzaboote";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    epic-eac = {
+      url = "github:rorupuntou/nixos-epic-eac";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    easyanticheat-eos.url = "github:nonetrix/eac-services-nix";
+
     wrapper-modules.url = "github:nix-community/nix-wrapper-modules";
   };
 

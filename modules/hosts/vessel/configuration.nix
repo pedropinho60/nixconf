@@ -12,8 +12,11 @@
       self.nixosModules.kitty
       self.nixosModules.git
       self.nixosModules.gaming
-    ];
 
+      inputs.lanzaboote.nixosModules.lanzaboote
+      inputs.epic-eac.nixosModules.default
+      inputs.easyanticheat-eos.nixosModules.default
+    ];
     nix.channel.enable = false;
     nixpkgs.config.allowUnfree = true;
 
@@ -34,12 +37,24 @@
 
     boot.loader = {
       systemd-boot = {
-        enable = true;
+        enable = false;
         configurationLimit = 10;
         memtest86.enable = true;
       };
       efi.canTouchEfiVariables = true;
     };
+
+    boot.lanzaboote = {
+      enable = true;
+      pkiBundle = "/var/lib/sbctl";
+    };
+
+    services.epicGamesEac = {
+      enable = true;
+      gpu = "amd";
+    };
+
+    services.easyanticheat-eos.enable = true;
 
     networking.hostName = "vessel";
 
@@ -155,6 +170,7 @@
       ddcutil
       qbittorrent
       fluxer-canary-bin
+      sbctl
     ];
 
     services.lact.enable = true;
